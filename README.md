@@ -49,3 +49,6 @@ O GitHub Actions gera o APK a partir do `CameraAUAD.zip`, usando o arquivo `.git
 ## Tecnologias
 
 Kotlin e CameraX.
+
+Site:
+https://camera-auad.hatchable.site/?utm_source=chatgpt.com
